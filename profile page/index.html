@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Anuj Dhaygude | Personal Profile</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: "Segoe UI", Arial, sans-serif;
+            background: linear-gradient(to bottom, #f4f6f8, #e9eef2);
+            color: #222;
+            line-height: 1.6;
+        }
+
+        /* HEADER */
+        header {
+            background: linear-gradient(135deg, #0077ff, #00c6ff);
+            color: white;
+            text-align: center;
+            padding: 70px 20px;
+        }
+
+        header h1 {
+            font-size: 2.6rem;
+            margin-bottom: 10px;
+        }
+
+        header p {
+            font-size: 1.15rem;
+            opacity: 0.95;
+        }
+
+        nav {
+            margin-top: 25px;
+        }
+
+        nav a {
+            color: white;
+            margin: 0 16px;
+            text-decoration: none;
+            font-weight: 600;
+            position: relative;
+        }
+
+        nav a::after {
+            content: "";
+            position: absolute;
+            width: 0;
+            height: 2px;
+            background: white;
+            left: 0;
+            bottom: -5px;
+            transition: width 0.3s ease;
+        }
+
+        nav a:hover::after {
+            width: 100%;
+        }
+
+        /* SECTIONS */
+        section {
+            max-width: 900px;
+            margin: 45px auto;
+            padding: 35px;
+            background: white;
+            border-radius: 14px;
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+        }
+
+        section h2 {
+            margin-bottom: 22px;
+            color: #0077ff;
+            border-left: 5px solid #0077ff;
+            padding-left: 12px;
+        }
+
+        /* ABOUT */
+        article {
+            display: flex;
+            align-items: center;
+            gap: 30px;
+        }
+
+        .profile-img {
+            width: 170px;
+            height: 170px;
+            border-radius: 12px;
+            object-fit: cover;
+            border: 4px solid #0077ff;
+            box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+        }
+
+        /* EDUCATION */
+        .edu-card {
+            background: linear-gradient(to right, #f4f8ff, #eef3ff);
+            padding: 22px 26px;
+            border-left: 6px solid #0077ff;
+            border-radius: 10px;
+            max-width: 650px;
+        }
+
+        .edu-card h3 {
+            margin-bottom: 6px;
+        }
+
+        .edu-card .college {
+            font-weight: 600;
+            color: #444;
+        }
+
+        .edu-card .year {
+            color: #0077ff;
+            font-weight: bold;
+        }
+
+        /* SKILLS */
+        ul {
+            list-style: none;
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+            gap: 15px;
+        }
+
+        ul li {
+            background: #eef5ff;
+            padding: 14px 16px;
+            border-radius: 10px;
+            font-weight: 600;
+            text-align: center;
+            transition: transform 0.3s ease, background 0.3s ease;
+        }
+
+        ul li:hover {
+            background: #dceaff;
+            transform: translateY(-4px);
+        }
+
+        /* CONTACT */
+        .contact-box {
+            background: #f8fbff;
+            padding: 25px;
+            border-radius: 10px;
+            border-left: 6px solid #0077ff;
+            font-weight: 500;
+        }
+
+        .contact-box p {
+            margin-bottom: 10px;
+        }
+
+        /* FOOTER */
+        footer {
+            text-align: center;
+            padding: 22px;
+            background: #111;
+            color: #bbb;
+            margin-top: 60px;
+            font-size: 0.9rem;
+        }
+
+        /* RESPONSIVE */
+        @media (max-width: 600px) {
+            article {
+                flex-direction: column;
+                text-align: center;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- HEADER -->
+    <header>
+        <h1>Anuj Dhaygude</h1>
+        <p>Web Development Intern | Frontend Learner</p>
+
+        <nav>
+            <a href="#about">About</a>
+            <a href="#education">Education</a>
+            <a href="#skills">Skills</a>
+            <a href="#contact">Contact</a>
+        </nav>
+    </header>
+
+    <!-- ABOUT -->
+    <section id="about">
+        <h2>About Me</h2>
+        <article>
+            <img src="profile.jpg.jpeg" alt="Profile photo of Anuj Dhaygude" class="profile-img">
+            <p>
+                Hello! I'm Anuj Dhaygude, an aspiring web developer with knowledge of
+                frontend and backend basics. I enjoy building clean, structured,
+                and user-friendly applications while continuously learning new
+                technologies.
+            </p>
+        </article>
+    </section>
+
+    <!-- EDUCATION -->
+    <section id="education">
+        <h2>Education</h2>
+        <article class="edu-card">
+            <h3>TE Computer Engineering (TE Comp)</h3>
+            <p class="college">Pimpri Chinchwad College of Engineering and Research</p>
+            <p class="year">2023 – Present</p>
+        </article>
+    </section>
+
+    <!-- SKILLS -->
+    <section id="skills">
+        <h2>Skills</h2>
+        <ul>
+            <li>HTML5 (Semantic & Accessible)</li>
+            <li>CSS3 (Flexbox & Grid)</li>
+            <li>JavaScript (Beginner)</li>
+            <li>Python Developer</li>
+            <li>Java Developer</li>
+            <li>MySQL Developer</li>
+            <li>Git & GitHub</li>
+            <li>Responsive Design</li>
+        </ul>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact">
+        <h2>Contact</h2>
+        <div class="contact-box">
+            <p>📧 Email: anujdhaygude0707@gmail.com</p>
+            <p>📞 Phone: 9022417182</p>
+            <p>📍 Location: Pune, Maharashtra</p>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer>
+        <p>© 2026 Anuj Dhaygude | Web Development Internship Project</p>
+    </footer>
+
+</body>
+</html>
